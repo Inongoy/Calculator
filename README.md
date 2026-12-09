@@ -1,72 +1,42 @@
 # Calculator
 
-## By: Innocent Ngoy
+A simple calculator for whole numbers. It does addition, subtraction, multiplication and division.
 
-## Description
-This is a simple calculator built using HTML, JavaScript, and CSS.
+Live site: https://inongoy.github.io/Calculator/
+
+## Why I built it
+I wanted to practise handling button clicks and keeping state in JavaScript, like the running total and the number being typed.
 
 ## Features
-- Addition, subtraction, multiplication, and division operations.
-- Clear button to reset the calculator.
-- Keyboard support for basic operations.
+- Number buttons 0 to 9.
+- Add, subtract, multiply and divide.
+- `C` clears everything.
+- The back arrow button deletes the last digit.
+- `=` shows the result.
 
-## Technologies Used
-- HTML: Used to structure the calculator interface.
-- CSS: Used for styling and layout.
-- JavaScript: Used for handling calculations and interactivity.
+## Built with
+HTML, CSS and JavaScript. No libraries.
 
-## Getting Started
-To use the calculator, simply open the index.html file in your web browser. The calculator will load in the browser, and you can start performing calculations.
+## Running it
+```bash
+git clone https://github.com/Inongoy/Calculator.git
+cd Calculator
+```
+
+Open `index.html` in your browser.
 
 ## Usage
-Click on the buttons to input numbers and perform calculations:
-- + key for addition.
-- - key for subtraction.
-- * key for multiplication.
-- / key for division.
-- = key to calculate the result.
-- Use the C button to clear the calculator and start a new calculation.
+Click a number, click an operator, click another number, then click `=`. For example, 7, then `+`, then 5, then `=` gives 12. You can chain operators before pressing `=`.
 
+## Known issues
+- Whole numbers only. There is no decimal point, and the code uses `parseInt`.
+- There is no keyboard input. You have to click the buttons. My old README said keyboard support existed, but the code does not have it.
+- Dividing by zero shows `Infinity`.
+- A running total of 0 is treated as "nothing yet", so some chains starting from 0 do not behave correctly.
 
-## Examples
-
-## Addition
-To perform an addition operation, follow these steps:
-
-- Enter the first number using the number buttons or the keyboard.
-- Click the + button.
-- Enter the second number using the number buttons or the keyboard.
-- click the = button to calculate the result.
-
-## Subtraction
-To perform a subtraction operation, follow these steps:
-
-- Enter the first number using the number buttons or the keyboard.
-- Click the - button.
-- Enter the second number using the number buttons or the keyboard.
-- click the = button to calculate the result.
-
-## Multiplication
-To perform a multiplication operation, follow these steps:
-
-- Enter the first number using the number buttons or the keyboard.
-- Click the * button 
-- Enter the second number using the number buttons or the keyboard.
-- click the = button to calculate the result.
-
-## Division
-To perform a division operation, follow these steps:
-
-- Enter the first number using the number buttons or the keyboard.
-- Click the / button.
-- Enter the second number using the number buttons or the keyboard.
-- click the = button to calculate the result.
-
-## Contribution
-Contributions to the calculator project are welcome. If you find any issues or have suggestions for improvements, feel free to open an issue or submit a pull request.
-
-## Deployed site
-
-Deployed site <a href="https://inongoy.github.io/Calculator/">here</a>.
-
-Enjoy calculating!
+## Project structure
+```
+index.html        layout and buttons
+Assets/styles.css styles
+Assets/index.js   calculator logic
+```
